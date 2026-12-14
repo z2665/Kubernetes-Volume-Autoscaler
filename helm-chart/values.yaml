@@ -54,7 +54,7 @@ deploymentStrategy:
 # Image registry and tag
 image:
   repository: ghcr.io/z2665/kubernetes-volume-autoscaler
-  tag: 1.0.9  # This should be replaced with an semver tag release automatically during CI for releases
+  tag: 1.0.10  # This should be replaced with an semver tag release automatically during CI for releases
 
 globalEnvs:
   ####################################
